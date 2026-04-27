@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://github.com/rtnpro/fedora-motd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "motd",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "motd"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.1.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "cd4fdf223c76ec998a415700c00c3146289b5bde964da9dbc1ca56c9de52aba5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fdf8260edea8ed7e588fe5d5b266fe2f27c14e9e0e71a30c43fa9630bbf846b5"
+        }
+      ],
+      "purl": "pkg:rpm/motd@0.1.3-1",
+      "type": "library",
+      "version": "0.1.3-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "883fd43db2923d30974536727279da7f9d7049a3d5c4a8aa1b11ddeb57cad753"
+        }
+      ],
+      "name": "motdgen-master.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "motdgen-master.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "motdgen-master.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "510060cee2aa61fc1ac62e4d7d32a8f5373843fbe868e4c385eb9dade973612d"
+        }
+      ],
+      "name": "03-niceos.sh",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "03-niceos.sh"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "03-niceos.sh"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://github.com/rtnpro/fedora-motd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "motd",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "motd"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.1.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "cd4fdf223c76ec998a415700c00c3146289b5bde964da9dbc1ca56c9de52aba5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fdf8260edea8ed7e588fe5d5b266fe2f27c14e9e0e71a30c43fa9630bbf846b5"
+        }
+      ],
+      "purl": "pkg:rpm/motd@0.1.3-1",
+      "type": "library",
+      "version": "0.1.3-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

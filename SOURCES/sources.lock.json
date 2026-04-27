@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 2,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "motdgen-master.tar.gz",
+      "gost12": "5e9aef83a9c58c98f0b85fad98e1ad842d49663d2d52b8948a205935a1f1d9fb",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "motdgen-master.tar.gz",
+      "remote_url": null,
+      "sha256": "883fd43db2923d30974536727279da7f9d7049a3d5c4a8aa1b11ddeb57cad753",
+      "size": 10867,
+      "token": "motdgen-master.tar.gz",
+      "wanted": "motdgen-master.tar.gz"
+    },
+    {
+      "dst_name": "03-niceos.sh",
+      "gost12": "03d63a4634583aa2e06ecd2eb4b1939362cd8b2ce316b7ba0515ef96a048f149",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "03-niceos.sh",
+      "remote_url": null,
+      "sha256": "510060cee2aa61fc1ac62e4d7d32a8f5373843fbe868e4c385eb9dade973612d",
+      "size": 2335,
+      "token": "03-niceos.sh",
+      "wanted": "03-niceos.sh"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "motd",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.1.3-1",
+    "name": "motd",
+    "release": "1",
+    "version": "0.1.3"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "motd.spec",
+    "gost12": "a7e37ebfef4c39eb5b24b57c3d739ea65ecc6bbd46f15a23204e06332a1ca4c1",
+    "preprocessed_sha256": "192047584180acf00762fe0fb004db194930aaf1d8aaa0bb3d0e34fd15ec8616",
+    "sha256": "cd4fdf223c76ec998a415700c00c3146289b5bde964da9dbc1ca56c9de52aba5"
+  }
+}
